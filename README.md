@@ -60,7 +60,7 @@ A production-grade web application that leverages a Random Forest classifier to 
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/ThreatPredict.git
+git clone https://github.com/AdityaKadam2902/Network-Attack-Detection-System.git
 cd ThreatPredict
 
 # 2. Create and activate virtual environment
